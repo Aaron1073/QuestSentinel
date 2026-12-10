@@ -1,0 +1,12 @@
+<!-- QuestSentinel — Angry Goose Inc. (AGI). User-assignable, reversible bindings. -->
+<Bindings xmlns="http://www.blizzard.com/wow/ui/">
+    <Binding name="QUESTSENTINEL_TOGGLE" header="QUESTSENTINEL">
+        SlashCmdList.QUESTSENTINEL("");
+    </Binding>
+    <Binding name="QUESTSENTINEL_SETTINGS">
+        SlashCmdList.QUESTSENTINEL("settings");
+    </Binding>
+    <Binding name="QUESTSENTINEL_TRACKER">
+        SlashCmdList.QUESTSENTINEL("tracker");
+    </Binding>
+</Bindings>

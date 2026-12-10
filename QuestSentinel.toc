@@ -1,0 +1,31 @@
+## Interface: 120105, 16001, 50504, 20506, 11509
+## Title: QuestSentinel
+## Notes: Modular quest management by Angry Goose Inc., with integrated quest progression.
+## Author: Angry Goose Inc. (AGI)
+## Version: 0.8.0-dev
+## OptionalDeps: TomTom, LibDataBroker-1.1
+## SavedVariables: QuestSentinelDB, QuestAgentDB
+## SavedVariablesPerCharacter: QuestSentinelCharacterDB, QuestAgentCharacterDB
+## Category-enUS: Quests & Leveling
+
+Core.lua
+Progress.lua
+Data.lua
+UI.lua
+Appearance.lua
+Rewards.lua
+Timers.lua
+Log.lua
+Tracker.lua
+Inventory.lua
+Dialogue.lua
+Items.lua
+Vendor.lua
+Navigation.lua
+Maps.lua
+Notifications.lua
+Social.lua
+Tooltips.lua
+Native.lua
+Options.lua
+Bindings.xml
